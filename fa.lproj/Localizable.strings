@@ -5,7 +5,7 @@
   Created by Jamal on 8/2/25.
   
 */
-"app_title" = "پخت تصادفی";
+"app_title" = "غذای راندوم";
 "suggest_food" = "پیشنهاد غذا";
 "enter_food" = "نام غذا را وارد کنید";
 "no_foods" = "هیچ غذایی موجود نیست. لطفاً اضافه کنید!";
