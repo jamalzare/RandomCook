@@ -66,6 +66,7 @@
 				89256AD32E70730900629B05 /* FoodRepository.swift */,
 				89256AAF2E70715900629B05 /* ImageCache.swift */,
 				89256AB12E70715900629B05 /* ImageResize.swift */,
+				89256AB92E70715900629B05 /* LanguageManager.swift */,
 				89256AC72E70718C00629B05 /* Extensions+Helpers.swift */,
 			);
 			path = data;
@@ -87,7 +88,6 @@
 				89256AB42E70715900629B05 /* Preview Content */,
 				89256AB52E70715900629B05 /* Assets.xcassets */,
 				89256AB72E70715900629B05 /* ContentView.swift */,
-				89256AB92E70715900629B05 /* LanguageManager.swift */,
 				89256ABA2E70715900629B05 /* RandomCookApp.swift */,
 			);
 			path = RandomCook;
