@@ -23,6 +23,11 @@
 		89256AD02E70721A00629B05 /* AddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ACF2E70721A00629B05 /* AddFoodView.swift */; };
 		89256AD22E70724300629B05 /* FoodListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD12E70724300629B05 /* FoodListView.swift */; };
 		89256AD42E70730900629B05 /* FoodRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD32E70730900629B05 /* FoodRepository.swift */; };
+		89256AD82E707AA600629B05 /* AdsIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD72E707AA600629B05 /* AdsIDs.swift */; };
+		89256ADA2E707AD600629B05 /* AdsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD92E707AD600629B05 /* AdsManager.swift */; };
+		89256ADC2E707B2100629B05 /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ADB2E707B2100629B05 /* BannerAdView.swift */; };
+		89256ADE2E707B4700629B05 /* InterstitialAd.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ADD2E707B4700629B05 /* InterstitialAd.swift */; };
+		89256AE22E707DF800629B05 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 89256AE12E707DF800629B05 /* GoogleMobileAds */; };
 		898F64292E3E47DF00A3DEFC /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 898F64272E3E47DF00A3DEFC /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
@@ -43,6 +48,12 @@
 		89256ACF2E70721A00629B05 /* AddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodView.swift; sourceTree = "<group>"; };
 		89256AD12E70724300629B05 /* FoodListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodListView.swift; sourceTree = "<group>"; };
 		89256AD32E70730900629B05 /* FoodRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodRepository.swift; sourceTree = "<group>"; };
+		89256AD52E707A7100629B05 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		89256AD72E707AA600629B05 /* AdsIDs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsIDs.swift; sourceTree = "<group>"; };
+		89256AD92E707AD600629B05 /* AdsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManager.swift; sourceTree = "<group>"; };
+		89256ADB2E707B2100629B05 /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdView.swift; sourceTree = "<group>"; };
+		89256ADD2E707B4700629B05 /* InterstitialAd.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterstitialAd.swift; sourceTree = "<group>"; };
+		89256AE32E7084BA00629B05 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		898F64122E3E41BE00A3DEFC /* RandomCook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RandomCook.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		898F64282E3E47DF00A3DEFC /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fa; path = fa.lproj/Localizable.strings; sourceTree = "<group>"; };
 		898F642A2E3E47EE00A3DEFC /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -53,6 +64,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				89256AE22E707DF800629B05 /* GoogleMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +95,8 @@
 		89256ABB2E70715900629B05 /* RandomCook */ = {
 			isa = PBXGroup;
 			children = (
+				89256AD62E707A8F00629B05 /* Ads */,
+				89256AD52E707A7100629B05 /* Info.plist */,
 				89256AB22E70715900629B05 /* data */,
 				89256AC62E70716700629B05 /* Views */,
 				89256AB42E70715900629B05 /* Preview Content */,
@@ -106,11 +120,30 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		89256AD62E707A8F00629B05 /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				89256AD72E707AA600629B05 /* AdsIDs.swift */,
+				89256AD92E707AD600629B05 /* AdsManager.swift */,
+				89256ADB2E707B2100629B05 /* BannerAdView.swift */,
+				89256ADD2E707B4700629B05 /* InterstitialAd.swift */,
+			);
+			path = Ads;
+			sourceTree = "<group>";
+		};
+		89256AE02E707DF800629B05 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		898F64092E3E41BE00A3DEFC = {
 			isa = PBXGroup;
 			children = (
 				898F64272E3E47DF00A3DEFC /* Localizable.strings */,
 				89256ABB2E70715900629B05 /* RandomCook */,
+				89256AE02E707DF800629B05 /* Frameworks */,
 				898F64132E3E41BE00A3DEFC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -140,6 +173,7 @@
 			);
 			name = RandomCook;
 			packageProductDependencies = (
+				89256AE12E707DF800629B05 /* GoogleMobileAds */,
 			);
 			productName = RandomCook;
 			productReference = 898F64122E3E41BE00A3DEFC /* RandomCook.app */;
@@ -167,9 +201,13 @@
 				en,
 				Base,
 				fa,
+				tr,
 			);
 			mainGroup = 898F64092E3E41BE00A3DEFC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				89256ADF2E707C9A00629B05 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 898F64132E3E41BE00A3DEFC /* Products */;
 			projectDirPath = "";
@@ -201,8 +239,11 @@
 				89256ABC2E70715900629B05 /* ImageCache.swift in Sources */,
 				89256ABD2E70715900629B05 /* Food.swift in Sources */,
 				89256AD22E70724300629B05 /* FoodListView.swift in Sources */,
+				89256ADC2E707B2100629B05 /* BannerAdView.swift in Sources */,
+				89256ADE2E707B4700629B05 /* InterstitialAd.swift in Sources */,
 				89256AD02E70721A00629B05 /* AddFoodView.swift in Sources */,
 				89256ABE2E70715900629B05 /* ImageResize.swift in Sources */,
+				89256AD82E707AA600629B05 /* AdsIDs.swift in Sources */,
 				89256ACC2E7071EF00629B05 /* TopBar.swift in Sources */,
 				89256AC02E70715900629B05 /* ContentView.swift in Sources */,
 				89256AC12E70715900629B05 /* FoodCard.swift in Sources */,
@@ -211,6 +252,7 @@
 				89256AC82E70718C00629B05 /* Extensions+Helpers.swift in Sources */,
 				89256ACA2E7071C500629B05 /* BackGradient.swift in Sources */,
 				89256AC32E70715900629B05 /* RandomCookApp.swift in Sources */,
+				89256ADA2E707AD600629B05 /* AdsManager.swift in Sources */,
 				89256ACE2E7071FD00629B05 /* RouletteWheel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -223,6 +265,7 @@
 			children = (
 				898F64282E3E47DF00A3DEFC /* fa */,
 				898F642A2E3E47EE00A3DEFC /* en */,
+				89256AE32E7084BA00629B05 /* tr */,
 			);
 			name = Localizable.strings;
 			sourceTree = "<group>";
@@ -360,12 +403,13 @@
 				DEVELOPMENT_TEAM = 5THL25LV8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "چی بپزم؟";
+				INFOPLIST_FILE = RandomCook/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Random Cook";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -391,12 +435,13 @@
 				DEVELOPMENT_TEAM = 5THL25LV8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "چی بپزم؟";
+				INFOPLIST_FILE = RandomCook/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Random Cook";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -433,6 +478,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		89256ADF2E707C9A00629B05 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		89256AE12E707DF800629B05 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89256ADF2E707C9A00629B05 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 898F640A2E3E41BE00A3DEFC /* Project object */;
 }

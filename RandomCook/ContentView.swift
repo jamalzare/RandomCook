@@ -19,6 +19,9 @@ struct ContentView: View {
     @Query private var foods: [Food]
     private var repo: FoodRepository { FoodRepository(context: context) }
     
+    @State private var interstitial = InterstitialAdHelper(adUnitID: AdsIDs.interstitial)
+    @State private var spinCount = 0
+    
     var body: some View {
         ZStack {
             BackGradient()
@@ -47,10 +50,13 @@ struct ContentView: View {
                     onSelect: { _ in }
                 )
                 
-                Spacer()
+                Spacer(minLength: 8)
+                BannerAdView(adUnitID: AdsIDs.banner)
+                    .frame(height: 50)
             }
             .onAppear {
                 repo.addDefaultFoodsIfNeeded()
+                interstitial.load()
             }
             .task(id: foods.count) {
                 for f in foods {

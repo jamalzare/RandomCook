@@ -21,6 +21,7 @@ struct TopBar: View {
             
             Menu {
                 Button("🇺🇸 English") { changeLanguage("en") }
+                Button("🇹🇷 Türkçe") { changeLanguage("tr") }
                 Button("🇮🇷 فارسی") { changeLanguage("fa") }
             } label: {
                 Image(systemName: "globe")

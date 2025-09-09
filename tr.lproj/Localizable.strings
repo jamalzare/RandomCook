@@ -1,0 +1,19 @@
+/* 
+  Localizable.strings
+  RandomCook
+
+  Created by Jamal on 8/2/25.
+  
+*/
+"app_title" = "Rastgele Yemek";
+"suggest_food" = "Yemek Öner";
+"enter_food" = "Yemek adı girin";
+"no_foods" = "Hiç yemek yok. Lütfen ekleyin!";
+"tap_to_get" = "Öneri almak için dokunun";
+"choosing" = "Seçiliyor...";
+"how_about" = "%@ nasıl?";
+
+"pizza" = "Pizza";
+"sandwich" = "Sandviç";
+"burger" = "Burger";
+"salad" = "Salata";

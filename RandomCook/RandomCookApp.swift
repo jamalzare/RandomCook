@@ -17,12 +17,14 @@ struct RandomCookApp: App {
 //            UserDefaults.standard.set("fa", forKey: "selectedLanguage")
 //            Bundle.setLanguage("fa")
 //        }
+        UIView.appearance().overrideUserInterfaceStyle = .light
     }
 
     var body: some Scene {
         WindowGroup {
             ContentView()
                 .environmentObject(languageManager)
+                .onAppear { AdsManager.start() }
         }
         .modelContainer(for: Food.self)
         
