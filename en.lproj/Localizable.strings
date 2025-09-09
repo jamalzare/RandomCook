@@ -5,10 +5,15 @@
   Created by Jamal on 8/2/25.
   
 */
-"app_title" = "What to Cook?";
-"suggest_food" = "Suggest Food 🍽️";
+"app_title" = "Random Cook";
+"suggest_food" = "Suggest Food";
 "enter_food" = "Enter food name";
+"no_foods" = "No foods available. Please add some!";
+"tap_to_get" = "Tap to get a suggestion";
 "choosing" = "Choosing...";
-"how_about" = "How about: %@?";
-"tap_to_get" = "Tap the button to get a suggestion!";
-"no_foods" = "Your food list is empty, please insert some foods!";
+"how_about" = "How about %@?";
+
+"pizza" = "Pizza";
+"sandwich" = "Sandwich";
+"burger" = "Burger";
+"salad" = "Salad";

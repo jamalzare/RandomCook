@@ -25,6 +25,7 @@ struct RandomCookApp: App {
                 .environmentObject(languageManager)
         }
         .modelContainer(for: Food.self)
+        
     }
 }
 

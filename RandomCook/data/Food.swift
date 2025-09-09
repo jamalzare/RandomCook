@@ -8,16 +8,14 @@
 import Foundation
 import SwiftData
 
-import SwiftData
-import SwiftUI
-
 @Model
-class Food: Identifiable {
-    var id = UUID()
+final class Food: Identifiable {
+    @Attribute(.unique) var id: UUID
     var name: String
-    var imageData: Data?   // To store the selected image
+    var imageData: Data?
 
-    init(name: String, imageData: Data? = nil) {
+    init(id: UUID = UUID(), name: String, imageData: Data? = nil) {
+        self.id = id
         self.name = name
         self.imageData = imageData
     }
