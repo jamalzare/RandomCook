@@ -7,22 +7,46 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		89256ABC2E70715900629B05 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AAF2E70715900629B05 /* ImageCache.swift */; };
+		89256ABD2E70715900629B05 /* Food.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AB02E70715900629B05 /* Food.swift */; };
+		89256ABE2E70715900629B05 /* ImageResize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AB12E70715900629B05 /* ImageResize.swift */; };
+		89256AC02E70715900629B05 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AB72E70715900629B05 /* ContentView.swift */; };
+		89256AC12E70715900629B05 /* FoodCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AB82E70715900629B05 /* FoodCard.swift */; };
+		89256AC22E70715900629B05 /* LanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AB92E70715900629B05 /* LanguageManager.swift */; };
+		89256AC32E70715900629B05 /* RandomCookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ABA2E70715900629B05 /* RandomCookApp.swift */; };
+		89256AC42E70715900629B05 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89256AB32E70715900629B05 /* Preview Assets.xcassets */; };
+		89256AC52E70715900629B05 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89256AB52E70715900629B05 /* Assets.xcassets */; };
+		89256AC82E70718C00629B05 /* Extensions+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AC72E70718C00629B05 /* Extensions+Helpers.swift */; };
+		89256ACA2E7071C500629B05 /* BackGradient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AC92E7071C500629B05 /* BackGradient.swift */; };
+		89256ACC2E7071EF00629B05 /* TopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ACB2E7071EF00629B05 /* TopBar.swift */; };
+		89256ACE2E7071FD00629B05 /* RouletteWheel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ACD2E7071FD00629B05 /* RouletteWheel.swift */; };
+		89256AD02E70721A00629B05 /* AddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256ACF2E70721A00629B05 /* AddFoodView.swift */; };
+		89256AD22E70724300629B05 /* FoodListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD12E70724300629B05 /* FoodListView.swift */; };
+		89256AD42E70730900629B05 /* FoodRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89256AD32E70730900629B05 /* FoodRepository.swift */; };
 		898F64292E3E47DF00A3DEFC /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 898F64272E3E47DF00A3DEFC /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		89256AAF2E70715900629B05 /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCache.swift; sourceTree = "<group>"; };
+		89256AB02E70715900629B05 /* Food.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Food.swift; sourceTree = "<group>"; };
+		89256AB12E70715900629B05 /* ImageResize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageResize.swift; sourceTree = "<group>"; };
+		89256AB32E70715900629B05 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		89256AB52E70715900629B05 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		89256AB72E70715900629B05 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		89256AB82E70715900629B05 /* FoodCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodCard.swift; sourceTree = "<group>"; };
+		89256AB92E70715900629B05 /* LanguageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageManager.swift; sourceTree = "<group>"; };
+		89256ABA2E70715900629B05 /* RandomCookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomCookApp.swift; sourceTree = "<group>"; };
+		89256AC72E70718C00629B05 /* Extensions+Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Extensions+Helpers.swift"; sourceTree = "<group>"; };
+		89256AC92E7071C500629B05 /* BackGradient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackGradient.swift; sourceTree = "<group>"; };
+		89256ACB2E7071EF00629B05 /* TopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBar.swift; sourceTree = "<group>"; };
+		89256ACD2E7071FD00629B05 /* RouletteWheel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouletteWheel.swift; sourceTree = "<group>"; };
+		89256ACF2E70721A00629B05 /* AddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodView.swift; sourceTree = "<group>"; };
+		89256AD12E70724300629B05 /* FoodListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodListView.swift; sourceTree = "<group>"; };
+		89256AD32E70730900629B05 /* FoodRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodRepository.swift; sourceTree = "<group>"; };
 		898F64122E3E41BE00A3DEFC /* RandomCook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RandomCook.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		898F64282E3E47DF00A3DEFC /* fa */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fa; path = fa.lproj/Localizable.strings; sourceTree = "<group>"; };
 		898F642A2E3E47EE00A3DEFC /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		898F64142E3E41BE00A3DEFC /* RandomCook */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RandomCook;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		898F640F2E3E41BE00A3DEFC /* Frameworks */ = {
@@ -35,11 +59,58 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		89256AB22E70715900629B05 /* data */ = {
+			isa = PBXGroup;
+			children = (
+				89256AB02E70715900629B05 /* Food.swift */,
+				89256AD32E70730900629B05 /* FoodRepository.swift */,
+				89256AAF2E70715900629B05 /* ImageCache.swift */,
+				89256AB12E70715900629B05 /* ImageResize.swift */,
+				89256AC72E70718C00629B05 /* Extensions+Helpers.swift */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		89256AB42E70715900629B05 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				89256AB32E70715900629B05 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		89256ABB2E70715900629B05 /* RandomCook */ = {
+			isa = PBXGroup;
+			children = (
+				89256AB22E70715900629B05 /* data */,
+				89256AC62E70716700629B05 /* Views */,
+				89256AB42E70715900629B05 /* Preview Content */,
+				89256AB52E70715900629B05 /* Assets.xcassets */,
+				89256AB72E70715900629B05 /* ContentView.swift */,
+				89256AB92E70715900629B05 /* LanguageManager.swift */,
+				89256ABA2E70715900629B05 /* RandomCookApp.swift */,
+			);
+			path = RandomCook;
+			sourceTree = "<group>";
+		};
+		89256AC62E70716700629B05 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				89256AC92E7071C500629B05 /* BackGradient.swift */,
+				89256ACB2E7071EF00629B05 /* TopBar.swift */,
+				89256ACD2E7071FD00629B05 /* RouletteWheel.swift */,
+				89256ACF2E70721A00629B05 /* AddFoodView.swift */,
+				89256AD12E70724300629B05 /* FoodListView.swift */,
+				89256AB82E70715900629B05 /* FoodCard.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
 		898F64092E3E41BE00A3DEFC = {
 			isa = PBXGroup;
 			children = (
 				898F64272E3E47DF00A3DEFC /* Localizable.strings */,
-				898F64142E3E41BE00A3DEFC /* RandomCook */,
+				89256ABB2E70715900629B05 /* RandomCook */,
 				898F64132E3E41BE00A3DEFC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -66,9 +137,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				898F64142E3E41BE00A3DEFC /* RandomCook */,
 			);
 			name = RandomCook;
 			packageProductDependencies = (
@@ -117,6 +185,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				89256AC42E70715900629B05 /* Preview Assets.xcassets in Resources */,
+				89256AC52E70715900629B05 /* Assets.xcassets in Resources */,
 				898F64292E3E47DF00A3DEFC /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -128,6 +198,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				89256ABC2E70715900629B05 /* ImageCache.swift in Sources */,
+				89256ABD2E70715900629B05 /* Food.swift in Sources */,
+				89256AD22E70724300629B05 /* FoodListView.swift in Sources */,
+				89256AD02E70721A00629B05 /* AddFoodView.swift in Sources */,
+				89256ABE2E70715900629B05 /* ImageResize.swift in Sources */,
+				89256ACC2E7071EF00629B05 /* TopBar.swift in Sources */,
+				89256AC02E70715900629B05 /* ContentView.swift in Sources */,
+				89256AC12E70715900629B05 /* FoodCard.swift in Sources */,
+				89256AD42E70730900629B05 /* FoodRepository.swift in Sources */,
+				89256AC22E70715900629B05 /* LanguageManager.swift in Sources */,
+				89256AC82E70718C00629B05 /* Extensions+Helpers.swift in Sources */,
+				89256ACA2E7071C500629B05 /* BackGradient.swift in Sources */,
+				89256AC32E70715900629B05 /* RandomCookApp.swift in Sources */,
+				89256ACE2E7071FD00629B05 /* RouletteWheel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

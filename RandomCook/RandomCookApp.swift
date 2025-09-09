@@ -13,10 +13,10 @@ struct RandomCookApp: App {
 
     init() {
         // Set default language on first launch
-        if UserDefaults.standard.string(forKey: "selectedLanguage") == nil {
-            UserDefaults.standard.set("fa", forKey: "selectedLanguage")
-            Bundle.setLanguage("fa")
-        }
+//        if UserDefaults.standard.string(forKey: "selectedLanguage") == nil {
+//            UserDefaults.standard.set("fa", forKey: "selectedLanguage")
+//            Bundle.setLanguage("fa")
+//        }
     }
 
     var body: some Scene {
